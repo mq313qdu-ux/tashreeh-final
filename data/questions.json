@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "ana-d-1-q001",
+    "lectureId": "ana-d-1",
+    "text": "What is the largest part of the brain that consists of two hemispheres?",
+    "options": [
+      "Cerebellum",
+      "Brainstem",
+      "Cerebrum",
+      "Spinal cord"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-1-q002",
+    "lectureId": "ana-d-1",
+    "text": "Which major groove separates the left and right cerebral hemispheres?",
+    "options": [
+      "Lateral (Sylvian) fissure",
+      "Longitudinal fissure",
+      "Central sulcus",
+      "Transverse fissure"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-1-q003",
+    "lectureId": "ana-d-1",
+    "text": "Which cerebral lobe is primarily responsible for visual information processing?",
+    "options": [
+      "Frontal lobe",
+      "Parietal lobe",
+      "Temporal lobe",
+      "Occipital lobe"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-d-1-q004",
+    "lectureId": "ana-d-1",
+    "text": "The precentral gyrus and primary motor cortex are located in which lobe?",
+    "options": [
+      "Frontal lobe",
+      "Parietal lobe",
+      "Occipital lobe",
+      "Temporal lobe"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-1-q005",
+    "lectureId": "ana-d-1",
+    "text": "Which of the following imaging modalities uses ionizing radiation to produce rapid cross-sectional scans?",
+    "options": [
+      "Magnetic Resonance Imaging (MRI)",
+      "Computed Tomography (CT)",
+      "Ultrasound",
+      "Positron Emission Tomography (PET)"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-1-q006",
+    "lectureId": "ana-d-1",
+    "text": "Which body plane divides the body into right and left portions?",
+    "options": [
+      "Axial plane",
+      "Coronal plane",
+      "Sagittal plane",
+      "Transverse plane"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-1-q007",
+    "lectureId": "ana-d-1",
+    "text": "On a non-contrast brain CT scan, how does normal bone appear due to high physical density?",
+    "options": [
+      "Dark black",
+      "Bright white (hyperdense)",
+      "Transparent",
+      "Uniform gray"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-1-q008",
+    "lectureId": "ana-d-1",
+    "text": "On a T2-weighted MRI scan, how does cerebrospinal fluid (CSF) typically appear?",
+    "options": [
+      "Dark",
+      "Bright (hyperintense)",
+      "Invisible",
+      "Green"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-1-q009",
+    "lectureId": "ana-d-1",
+    "text": "The cerebral cortex is composed predominantly of which type of matter?",
+    "options": [
+      "Gray matter",
+      "White matter",
+      "Spongy bone",
+      "Adipose tissue"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-1-q010",
+    "lectureId": "ana-d-1",
+    "text": "Which cerebral lobe contains the primary visual cortex?",
+    "options": [
+      "Frontal",
+      "Parietal",
+      "Temporal",
+      "Occipital"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-d-1-q011",
+    "lectureId": "ana-d-1",
+    "text": "On a typical non-contrast CT brain, how does normal gray matter usually appear compared with white matter?",
+    "options": [
+      "Lower in attenuation",
+      "Higher in attenuation",
+      "Completely black",
+      "Always identical in attenuation"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-1-q012",
+    "lectureId": "ana-d-1",
+    "text": "A student is examining an axial T2-weighted brain MRI. How does CSF typically appear?",
+    "options": [
+      "Dark",
+      "Bright",
+      "Identical to bone",
+      "Always invisible"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-2-q001",
+    "lectureId": "ana-d-2",
+    "text": "Which anatomical structure connects the left and right cerebral hemispheres?",
+    "options": [
+      "Thalamus",
+      "Corpus callosum",
+      "Internal capsule",
+      "Basal ganglia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-2-q002",
+    "lectureId": "ana-d-2",
+    "text": "What is the largest commissural white matter tract in the human brain?",
+    "options": [
+      "Internal capsule",
+      "Corpus callosum",
+      "Optic tract",
+      "Corticospinal tract"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-2-q003",
+    "lectureId": "ana-d-2",
+    "text": "How many distinct anatomical segments does the corpus callosum have from anterior to posterior?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-2-q004",
+    "lectureId": "ana-d-2",
+    "text": "Which segment of the corpus callosum forms the prominent anterior \"knee\" that connects the frontal lobes?",
+    "options": [
+      "Rostrum",
+      "Genu",
+      "Body",
+      "Splenium"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-2-q005",
+    "lectureId": "ana-d-2",
+    "text": "Which imaging modality is considered the gold-standard for evaluating the corpus callosum due to its superior soft-tissue contrast?",
+    "options": [
+      "X-ray",
+      "Fluoroscopy",
+      "Magnetic Resonance Imaging (MRI)",
+      "Non-contrast CT"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-2-q006",
+    "lectureId": "ana-d-2",
+    "text": "On a standard DTI (Diffusion Tensor Imaging) color map, what color represents transverse fibers like the corpus callosum?",
+    "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "Yellow"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-2-q007",
+    "lectureId": "ana-d-2",
+    "text": "Which structures combine to form the Striatum?",
+    "options": [
+      "Caudate nucleus + Globus pallidus",
+      "Caudate nucleus + Putamen",
+      "Putamen + Globus pallidus",
+      "Thalamus + Hypothalamus"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-2-q008",
+    "lectureId": "ana-d-2",
+    "text": "What shape does the internal capsule typically have on cross-section, acting as a critical boundary landmark?",
+    "options": [
+      "O-shaped",
+      "V-shaped (or boomerang-shaped)",
+      "Circular",
+      "Square"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-2-q009",
+    "lectureId": "ana-d-2",
+    "text": "On a non-contrast CT scan, what is the approximate density (in Hounsfield Units) of the basal ganglia?",
+    "options": [
+      "0 to 10 HU",
+      "20 to 30 HU",
+      "35 to 45 HU",
+      "80 to 100 HU"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-2-q010",
+    "lectureId": "ana-d-2",
+    "text": "Physiological calcifications within which structure are commonly found as a normal variant in elderly individuals (over 60)?",
+    "options": [
+      "Globus pallidus",
+      "Corpus callosum",
+      "Optic chiasm",
+      "Pituitary gland"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-2-q011",
+    "lectureId": "ana-d-2",
+    "text": "Which MRI sequence reveals dark signal within the basal ganglia due to physiological iron deposition?",
+    "options": [
+      "T1-weighted",
+      "T2-weighted",
+      "SWI / T2*",
+      "Proton density"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-2-q012",
+    "lectureId": "ana-d-2",
+    "text": "Which type of white matter fibers within the cerebral hemispheres connects corresponding areas of the two hemispheres?",
+    "options": [
+      "Association fibers",
+      "Commissural fibers",
+      "Projection fibers",
+      "Arcuate fibers"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-2-q013",
+    "lectureId": "ana-d-2",
+    "text": "On a standard Diffusion Tensor Imaging (DTI) color-coded directional map, what color represents transverse (left-right) fibers such as the corpus callosum?",
+    "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "Yellow"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-2-q014",
+    "lectureId": "ana-d-2",
+    "text": "What structures constitute the Striatum (primary input zone of the basal ganglia)?",
+    "options": [
+      "Caudate nucleus + Globus pallidus",
+      "Putamen + Globus pallidus",
+      "Caudate nucleus + Putamen",
+      "Caudate nucleus + Putamen + Globus pallidus"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-2-q015",
+    "lectureId": "ana-d-2",
+    "text": "Which structure forms the lateral border of the internal capsule?",
+    "options": [
+      "Caudate nucleus and thalamus",
+      "Claustrum and insula",
+      "Lentiform nucleus (putamen + globus pallidus)",
+      "Cingulate gyrus"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-2-q016",
+    "lectureId": "ana-d-2",
+    "text": "Which of the following statements regarding physiological calcifications on a non-contrast CT in the elderly is correct?",
+    "options": [
+      "They are typically unilateral and asymmetric",
+      "They most commonly occur within the globus pallidus in adults over 60 years of age",
+      "They always indicate acute hemorrhage",
+      "They appear hypodense relative to the surrounding white matter"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-3-q001",
+    "lectureId": "ana-d-3",
+    "text": "Which structure serves as a sensory relay station for all sensory stimuli except olfaction?",
+    "options": [
+      "Hypothalamus",
+      "Thalamus",
+      "Pineal gland",
+      "Pons"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-3-q002",
+    "lectureId": "ana-d-3",
+    "text": "The hypothalamus forms which part of the third ventricle?",
+    "options": [
+      "Roof",
+      "Lateral walls",
+      "Floor",
+      "Posterior wall"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-3-q003",
+    "lectureId": "ana-d-3",
+    "text": "What percentage of adults typically exhibit physiological calcification of the pineal gland on a CT scan?",
+    "options": [
+      "Up to 10%",
+      "Up to 20%",
+      "Up to 40%",
+      "Up to 80%"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-3-q004",
+    "lectureId": "ana-d-3",
+    "text": "The anterior lobe of the pituitary gland (adenohypophysis) is derived from which embryonic structure?",
+    "options": [
+      "Neural ectoderm",
+      "Oral ectoderm (Rathke's pouch)",
+      "Diencephalon floor",
+      "Posterior wall of the third ventricle"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-3-q005",
+    "lectureId": "ana-d-3",
+    "text": "Which hormones are stored and released by the posterior pituitary gland?",
+    "options": [
+      "Growth hormone and Prolactin",
+      "Thyroid-stimulating hormone and ACTH",
+      "ADH (vasopressin) and Oxytocin",
+      "FSH and LH"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-3-q006",
+    "lectureId": "ana-d-3",
+    "text": "The dorsal tegmentum of the pons contains the nuclei of CN V, VI, VII, and:",
+    "options": [
+      "CN IV",
+      "CN VIII",
+      "CN IX",
+      "CN XII"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-3-q007",
+    "lectureId": "ana-d-3",
+    "text": "Approximately how long is the medulla oblongata?",
+    "options": [
+      "1 cm",
+      "2 cm",
+      "3 cm",
+      "5 cm"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-3-q008",
+    "lectureId": "ana-d-3",
+    "text": "Why is CT evaluation of the posterior fossa significantly limited?",
+    "options": [
+      "Lack of tissue contrast",
+      "Beam-hardening streak artifacts from dense petrous bones",
+      "Excessive patient movement during scanning",
+      "Inadequate radiation dosage"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-3-q009",
+    "lectureId": "ana-d-3",
+    "text": "On T2/FLAIR MRI, how does the thalamus appear relative to the posterior limb of the internal capsule?",
+    "options": [
+      "Hypointense",
+      "Isointense",
+      "Hyperintense",
+      "Completely dark"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-3-q010",
+    "lectureId": "ana-d-3",
+    "text": "Which part of the brainstem acts as the caudal transition zone into the spinal cord?",
+    "options": [
+      "Midbrain",
+      "Pons",
+      "Medulla oblongata",
+      "Thalamus"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-3-q011",
+    "lectureId": "ana-d-3",
+    "text": "The thalamus serves as a major relay station to and from the cerebral cortex for all sensory stimuli, except the:",
+    "options": [
+      "Optic nerves",
+      "Olfactory nerves",
+      "Auditory nerves",
+      "Trigeminal nerves"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-3-q012",
+    "lectureId": "ana-d-3",
+    "text": "The most caudal part of the brainstem, between the pons and the spinal cord, is the:",
+    "options": [
+      "Midbrain",
+      "Medulla oblongata",
+      "Cerebellum",
+      "Thalamus"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-3-q013",
+    "lectureId": "ana-d-3",
+    "text": "Which small, unpaired midline structure is described as pine-cone shaped?",
+    "options": [
+      "Pituitary gland",
+      "Hypothalamus",
+      "Pineal gland",
+      "Mammillary body"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-4-q001",
+    "lectureId": "ana-d-4",
+    "text": "Where is the cerebellum anatomically located within the cranial cavity?",
+    "options": [
+      "Anterior cranial fossa",
+      "Middle cranial fossa",
+      "Posterior cranial fossa",
+      "Superior cranial vault"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-4-q002",
+    "lectureId": "ana-d-4",
+    "text": "Which of the following is a classic clinical manifestation of cerebellar damage?",
+    "options": [
+      "Spastic paralysis",
+      "Ataxia (loss of coordination)",
+      "Complete sensory loss (anesthesia)",
+      "Expressive aphasia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-4-q003",
+    "lectureId": "ana-d-4",
+    "text": "Through which structure do the paired lateral ventricles communicate with the third ventricle?",
+    "options": [
+      "Cerebral aqueduct (of Sylvius)",
+      "Foramen of Monro",
+      "Foramen of Magendie",
+      "Foramina of Luschka"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-4-q004",
+    "lectureId": "ana-d-4",
+    "text": "Approximately how much cerebrospinal fluid (CSF) does an adult produce in a single day?",
+    "options": [
+      "150 mL",
+      "300 mL",
+      "500 mL",
+      "1,000 mL"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-4-q005",
+    "lectureId": "ana-d-4",
+    "text": "Given a total circulating CSF volume of about 150 mL, approximately how many times per day is the CSF fully replaced?",
+    "options": [
+      "1 to 2 times",
+      "3 to 4 times",
+      "6 to 8 times",
+      "10 to 12 times"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-4-q006",
+    "lectureId": "ana-d-4",
+    "text": "What are the two lateral openings of the fourth ventricle called?",
+    "options": [
+      "Foramina of Monro",
+      "Foramina of Luschka",
+      "Foramen of Magendie",
+      "Interventricular foramina"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-4-q007",
+    "lectureId": "ana-d-4",
+    "text": "On a non-contrast head CT scan, how does normal cerebrospinal fluid (CSF) appear?",
+    "options": [
+      "Hyperdense and bright white",
+      "Isodense to gray matter",
+      "Hypodense and dark (0–10 HU)",
+      "Calcified (>100 HU)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-4-q008",
+    "lectureId": "ana-d-4",
+    "text": "Benign calcification of the choroid plexus is a normal aging finding most frequently seen in which ventricles, and how does it appear on CT?",
+    "options": [
+      "Lateral ventricles; hyperdense (bright white)",
+      "Fourth ventricle; hypodense (dark)",
+      "Third ventricle; isodense",
+      "Cerebral aqueduct; hypodense"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-4-q009",
+    "lectureId": "ana-d-4",
+    "text": "How does normal cerebrospinal fluid (CSF) appear on a T2-weighted MRI brain scan?",
+    "options": [
+      "Dark (hypointense)",
+      "Bright (hyperintense)",
+      "Completely suppressed (black)",
+      "Enhancing uniformly"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-4-q010",
+    "lectureId": "ana-d-4",
+    "text": "Which MRI sequence suppresses the CSF signal to dark, making it particularly useful for spotting periventricular pathology?",
+    "options": [
+      "T1-weighted",
+      "T2-weighted",
+      "FLAIR",
+      "Diffusion-Weighted Imaging (DWI)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-4-q011",
+    "lectureId": "ana-d-4",
+    "text": "Which inflow vessels provide the vast majority (about 80%) of the blood supply to the brain?",
+    "options": [
+      "Vertebral arteries",
+      "Internal Carotid Arteries (ICA)",
+      "External carotid arteries",
+      "Basilar artery"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-4-q012",
+    "lectureId": "ana-d-4",
+    "text": "The basilar artery is formed by the merging of which two vessels inside the skull?",
+    "options": [
+      "Internal carotid arteries",
+      "Middle cerebral arteries",
+      "Vertebral arteries",
+      "Anterior cerebral arteries"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-4-q013",
+    "lectureId": "ana-d-4",
+    "text": "Which cerebral artery territory is considered the largest highway and the most common location for a stroke?",
+    "options": [
+      "Anterior Cerebral Artery (ACA)",
+      "Middle Cerebral Artery (MCA)",
+      "Posterior Cerebral Artery (PCA)",
+      "Basilar Artery"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-4-q014",
+    "lectureId": "ana-d-4",
+    "text": "The Posterior Cerebral Artery (PCA) primarily supplies blood to the back of the brain, which is mainly responsible for controlling:",
+    "options": [
+      "Vision",
+      "Speech",
+      "Leg movement",
+      "Hearing"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-4-q015",
+    "lectureId": "ana-d-4",
+    "text": "The superior sagittal sinus and the straight sinus meet near the back of the head to form which structure?",
+    "options": [
+      "Transverse sinus",
+      "Confluence of sinuses",
+      "Sigmoid sinus",
+      "Internal jugular vein"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q001",
+    "lectureId": "ana-d-5",
+    "text": "What percentage of the total height of the vertebral column is typically accounted for by the intervertebral discs?",
+    "options": [
+      "Approximately 10%",
+      "Approximately 25%",
+      "Approximately 40%",
+      "Approximately 50%"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q002",
+    "lectureId": "ana-d-5",
+    "text": "Which part of the intervertebral disc is central and gelatinous in nature?",
+    "options": [
+      "Annulus fibrosus",
+      "Nucleus pulposus",
+      "Lamina",
+      "Facet capsule"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q003",
+    "lectureId": "ana-d-5",
+    "text": "What is the shape of the intervertebral discs in the thoracic region?",
+    "options": [
+      "Wedge-shaped",
+      "Flat",
+      "Circular",
+      "Biconcave"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q004",
+    "lectureId": "ana-d-5",
+    "text": "Which ligament extends along the anterior surface of the vertebral bodies and intervertebral discs from the occipital bone to the upper sacrum?",
+    "options": [
+      "Posterior longitudinal ligament",
+      "Anterior longitudinal ligament",
+      "Ligamentum flavum",
+      "Supraspinous ligament"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q005",
+    "lectureId": "ana-d-5",
+    "text": "The posterior longitudinal ligament passes along the posterior surface of the vertebral bodies starting from which anatomical level down to the sacrum?",
+    "options": [
+      "The atlas (C1)",
+      "The axis (C2)",
+      "The vertebra prominens (C7)",
+      "The first thoracic vertebra (T1)"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q006",
+    "lectureId": "ana-d-5",
+    "text": "Which ligament connects the anterior surface of the lamina above to the posterior surface of the lamina below?",
+    "options": [
+      "Interspinous ligament",
+      "Intertransverse ligament",
+      "Ligamentum flavum",
+      "Supraspinous ligament"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-5-q007",
+    "lectureId": "ana-d-5",
+    "text": "Above the level of C7, the supraspinous ligament is anatomically represented by which structure?",
+    "options": [
+      "Nuchal ligament",
+      "Tectorial membrane",
+      "Anterior atlanto-occipital membrane",
+      "Intertransverse ligament"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-5-q008",
+    "lectureId": "ana-d-5",
+    "text": "At approximately which vertebral body level does the spinal cord terminate in a normal adult?",
+    "options": [
+      "T12 level",
+      "L1 level",
+      "L3 level",
+      "S1 level"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q009",
+    "lectureId": "ana-d-5",
+    "text": "What is the approximate length of the adult spinal cord?",
+    "options": [
+      "20–25 cm",
+      "30–35 cm",
+      "42–45 cm",
+      "55–60 cm"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-5-q010",
+    "lectureId": "ana-d-5",
+    "text": "What name is given to the longitudinal CSF-filled space running the entire length of the spinal cord from the fourth ventricle to the conus medullaris?",
+    "options": [
+      "Central canal",
+      "Subarachnoid space",
+      "Lumbar cistern",
+      "Epidural space"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-5-q011",
+    "lectureId": "ana-d-5",
+    "text": "Moving from outer to inner, what is the correct sequence of the three layers of the spinal meninges?",
+    "options": [
+      "Arachnoid mater → Dura mater → Pia mater",
+      "Pia mater → Arachnoid mater → Dura mater",
+      "Dura mater → Arachnoid mater → Pia mater",
+      "Dura mater → Pia mater → Arachnoid mater"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-5-q012",
+    "lectureId": "ana-d-5",
+    "text": "Which of the following components is found within the spinal epidural space?",
+    "options": [
+      "Cerebrospinal fluid exclusively",
+      "Fat and the internal vertebral venous plexus",
+      "Major cerebral arteries",
+      "Brainstem tissue"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q013",
+    "lectureId": "ana-d-5",
+    "text": "The spinal subdural space is best described as a potential space located between which two structures?",
+    "options": [
+      "The dura mater and the vertebral periosteum",
+      "The spinal arachnoid mater and the spinal dura mater",
+      "The pia mater and the spinal cord surface",
+      "The arachnoid mater and pia mater"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q014",
+    "lectureId": "ana-d-5",
+    "text": "Approximately what fraction of the total cerebrospinal fluid volume (150 mL total) is contained within the spinal subarachnoid space?",
+    "options": [
+      "About 25 mL (one-sixth)",
+      "About 75 mL (half)",
+      "About 125 mL (five-sixths)",
+      "About 10 mL (less than ten percent)"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q015",
+    "lectureId": "ana-d-5",
+    "text": "Which of the following is considered a standard clinical indication for performing a spine MRI?",
+    "options": [
+      "Evaluation of birth defects, trauma, and tumors",
+      "Measurement of systemic blood pressure",
+      "Diagnosis of primary iron-deficiency anemia",
+      "Assessment of primary lung ventilation rates"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-5-q016",
+    "lectureId": "ana-d-5",
+    "text": "Which of the following patient conditions represents a classic contraindication or safety hazard for undergoing an MRI scan?",
+    "options": [
+      "Having a history of mild seasonal allergies",
+      "Having a heart pacemaker",
+      "Having controlled essential hypertension",
+      "Having a healed bone fracture with no metal hardware"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q017",
+    "lectureId": "ana-d-5",
+    "text": "What is the typical base scan duration for a standard spine MRI examination without contrast?",
+    "options": [
+      "5 to 10 minutes",
+      "30 to 60 minutes",
+      "2 to 3 hours",
+      "4 to 5 hours"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q018",
+    "lectureId": "ana-d-5",
+    "text": "If contrast material is administered during a spine MRI study, approximately how much additional scan time is required for post-injection imaging?",
+    "options": [
+      "2 to 5 minutes",
+      "15 to 20 minutes",
+      "45 to 60 minutes",
+      "90 minutes"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q019",
+    "lectureId": "ana-d-5",
+    "text": "On an axial MRI of the spine, which robust ligament is clearly visualized bridging the posterior aspect of the spinal canal between adjacent laminae?",
+    "options": [
+      "Anterior longitudinal ligament",
+      "Ligamentum flavum",
+      "Alar ligament",
+      "Transverse cervical ligament"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q020",
+    "lectureId": "ana-d-5",
+    "text": "What structure marks the tapering inferior termination of the spinal cord proper before transitioning into the cauda equina and filum terminale?",
+    "options": [
+      "Conus medullaris",
+      "Cervical enlargement",
+      "Lumbar enlargement",
+      "Cavernous sinus"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-5-q021",
+    "lectureId": "ana-d-5",
+    "text": "How many total vertebrae are present in the adult vertebral column?",
+    "options": [
+      "33",
+      "24",
+      "31",
+      "35"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-5-q022",
+    "lectureId": "ana-d-5",
+    "text": "Which vertebral region consists of 12 vertebrae (T1–T12)?",
+    "options": [
+      "Cervical",
+      "Lumbar",
+      "Thoracic",
+      "Sacral"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-5-q023",
+    "lectureId": "ana-d-5",
+    "text": "Which CT window setting is best suited for evaluating pedicle integrity, complex fractures, and neural canal dimensions?",
+    "options": [
+      "Soft tissue window",
+      "Bone window",
+      "Lung window",
+      "Mediastinal window"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q024",
+    "lectureId": "ana-d-5",
+    "text": "Which of the following structures is best evaluated using a CT soft tissue window?",
+    "options": [
+      "Cortical bone margins",
+      "Facet joint arthritis",
+      "Pedicle cortical integrity",
+      "Paraspinous muscles and epidural fat"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-d-5-q025",
+    "lectureId": "ana-d-5",
+    "text": "On a normal T1-weighted MRI of the spine, how do fatty bone marrow and cerebrospinal fluid (CSF) typically appear?",
+    "options": [
+      "Fatty marrow is dark; CSF is bright",
+      "Both fatty marrow and CSF are bright",
+      "Fatty marrow is bright (intermediate-high signal); CSF is dark (hypointense)",
+      "Both fatty marrow and CSF are hypointense"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-5-q026",
+    "lectureId": "ana-d-5",
+    "text": "On a normal T2-weighted MRI of the spine, why does CSF produce a \"myelographic effect\"?",
+    "options": [
+      "Because CSF is very bright (hyperintense), outlining the spinal cord and nerve roots",
+      "Because CSF is dark and highlights bright epidural fat",
+      "Because T2 weighting suppresses all fluid signals",
+      "Because T2 weighting converts cortical bone into a bright signal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-5-q027",
+    "lectureId": "ana-d-5",
+    "text": "How many intervertebral discs are present in total, and between which levels are they located?",
+    "options": [
+      "24 discs, from C1 to L5",
+      "22 discs, from T1 to S1",
+      "25 discs, from C2 to the coccyx",
+      "23 discs, from C2 to the sacrum"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-d-5-q028",
+    "lectureId": "ana-d-5",
+    "text": "Approximately what percentage of the total height of the vertebral column do intervertebral discs account for, and how does this change with age?",
+    "options": [
+      "About 10%; increases with age",
+      "About 40%; remains constant throughout life",
+      "About 25%; decreases with age as disc height is lost",
+      "About 50%; increases as vertebral bodies compress"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-5-q029",
+    "lectureId": "ana-d-5",
+    "text": "Which shape characterizes the intervertebral discs in the thoracic region compared with the cervical and lumbar regions?",
+    "options": [
+      "Wedge-shaped in the thoracic region; flat in the cervical and lumbar regions",
+      "Flat in the thoracic region; wedge-shaped in the cervical and lumbar regions",
+      "Biconcave in the thoracic region; cylindrical in the lumbar region",
+      "Triangular in the thoracic region; oval in the cervical region"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q030",
+    "lectureId": "ana-d-5",
+    "text": "Which part of the intervertebral disc acts as the central, gelatinous shock absorber?",
+    "options": [
+      "Annulus fibrosus",
+      "Ligamentum flavum",
+      "Nucleus pulposus",
+      "Vertebral endplate"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-5-q031",
+    "lectureId": "ana-d-5",
+    "text": "Where does the anterior longitudinal ligament (ALL) extend, and what motion does it primarily prevent?",
+    "options": [
+      "From the occipital bone to the upper sacrum; prevents hyperextension",
+      "From the axis to the sacrum; prevents hyperflexion",
+      "Between adjacent laminae; prevents lateral bending",
+      "Along spinous process tips; prevents rotation"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-5-q032",
+    "lectureId": "ana-d-5",
+    "text": "Which ligament runs along the posterior surface of the vertebral bodies inside the spinal canal and helps prevent hyperflexion?",
+    "options": [
+      "Anterior longitudinal ligament",
+      "Posterior longitudinal ligament (PLL)",
+      "Ligamentum flavum",
+      "Intertransverse ligament"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q033",
+    "lectureId": "ana-d-5",
+    "text": "Which ligament connects adjoining laminae and can hypertrophy to contribute to spinal stenosis?",
+    "options": [
+      "Anterior longitudinal ligament",
+      "Supraspinous ligament",
+      "Interspinous ligament",
+      "Ligamentum flavum"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-d-5-q034",
+    "lectureId": "ana-d-5",
+    "text": "Above the level of C7, what structure represents the continuation of the supraspinous ligament?",
+    "options": [
+      "Posterior longitudinal ligament",
+      "Intertransverse ligament",
+      "Ligamentum nuchae",
+      "Filum terminale"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-5-q035",
+    "lectureId": "ana-d-5",
+    "text": "What is the approximate length of the adult spinal cord, and at approximately which vertebral level does it terminate as the conus medullaris?",
+    "options": [
+      "30–35 cm; terminates at L3",
+      "42–45 cm; terminates at approximately the L1 vertebral body level",
+      "50–55 cm; terminates at S1",
+      "42–45 cm; terminates at T12"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q036",
+    "lectureId": "ana-d-5",
+    "text": "Into how many parts is the spinal cord divided?",
+    "options": [
+      "1 part",
+      "2 parts",
+      "3 parts",
+      "5 parts"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-5-q037",
+    "lectureId": "ana-d-5",
+    "text": "Which space lies between the dura mater and the periosteum/ligaments of the vertebral canal, and what does it contain?",
+    "options": [
+      "Epidural space; contains fat, internal vertebral venous plexus, and spinal nerve roots",
+      "Subarachnoid space; contains CSF, arteries, and veins",
+      "Subdural space; contains half of total CSF volume",
+      "Central canal; contains epidural fat and arteries"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-5-q038",
+    "lectureId": "ana-d-5",
+    "text": "Approximately how much of the total CSF volume (out of 150 mL) is found within the spinal subarachnoid space?",
+    "options": [
+      "About 25 mL",
+      "About 75 mL (roughly half)",
+      "About 50 mL",
+      "About 120 mL"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q039",
+    "lectureId": "ana-d-5",
+    "text": "Which of the following is a recognized contraindication or safety precaution for a spine MRI exam?",
+    "options": [
+      "Mild lumbar disc degeneration",
+      "Presence of epidural fat",
+      "Heart pacemaker or metallic foreign body (metal sliver) in the eye",
+      "Normal cervical lordosis"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-5-q040",
+    "lectureId": "ana-d-5",
+    "text": "During myelography, where is lumbar puncture typically performed under fluoroscopic guidance, and what appearance does spinal stenosis produce on the contrast column?",
+    "options": [
+      "L1–L2; \"bull's-eye\" pattern",
+      "T12–L1; \"teardrop\" pattern",
+      "L3–L4; \"hourglass\" pattern at the stenotic level",
+      "L5–S1; \"ribbon\" pattern"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-5-q041",
+    "lectureId": "ana-d-5",
+    "text": "A trauma patient undergoes a spine CT to evaluate suspected pedicle disruption and narrowing of the bony neural canal. Which window and reconstruction capability are most advantageous?",
+    "options": [
+      "Soft tissue window with axial-only views",
+      "Bone window with multiplanar reconstruction (axial, sagittal, and coronal)",
+      "Soft tissue window with non-contrast delayed phase only",
+      "Bone window limited to the cervical region"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q042",
+    "lectureId": "ana-d-5",
+    "text": "A patient with a non-MRI-compatible cardiac pacemaker presents with suspected lumbar spinal stenosis. Which imaging procedure is appropriate to evaluate the spinal canal, and what contrast is injected?",
+    "options": [
+      "CT with soft tissue window; oral barium sulfate",
+      "T2-weighted MRI; intravenous gadolinium",
+      "Myelography (fluoroscopic or CT); non-ionic iodinated contrast injected intrathecally into the subarachnoid space",
+      "Plain radiograph only; air insufflation into the epidural space"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-d-5-q043",
+    "lectureId": "ana-d-5",
+    "text": "When reviewing a normal sagittal T2-weighted spine MRI, how can you distinguish the intervertebral disc's inner central region from its outer peripheral ring?",
+    "options": [
+      "The central disc nucleus is bright, whereas the peripheral annulus is dark",
+      "Both the central nucleus and peripheral annulus appear uniformly dark",
+      "The central disc nucleus is dark, whereas the peripheral annulus is bright",
+      "The central nucleus matches bright CSF, while the annulus matches bright fatty marrow"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-d-5-q044",
+    "lectureId": "ana-d-5",
+    "text": "A radiologist inspecting a sagittal spine MRI notes a structure lying between the dura mater and the ligaments/periosteum of the vertebral canal that contains fat and the internal vertebral venous plexus. Which space is this?",
+    "options": [
+      "Subarachnoid space",
+      "Subdural space",
+      "Central canal",
+      "Epidural space"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-d-5-q045",
+    "lectureId": "ana-d-5",
+    "text": "During a spine MRI exam that requires intravenous contrast injection, approximately how much extra time does acquiring post-contrast images typically add to the baseline 30–60 minute exam?",
+    "options": [
+      "5 to 10 minutes",
+      "15 to 20 minutes",
+      "45 to 60 minutes",
+      "No additional scan time is required"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q046",
+    "lectureId": "ana-d-5",
+    "text": "How much cerebrospinal fluid does the spinal subdural space contain?",
+    "options": [
+      "About 75 mL",
+      "A minute quantity",
+      "About half of the total volume",
+      "About 150 mL"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-d-5-q047",
+    "lectureId": "ana-d-5",
+    "text": "The interspinous and supraspinous ligaments connect adjacent spinous processes between which levels?",
+    "options": [
+      "From C1 to C7",
+      "From C7 to the sacrum",
+      "From the occipital bone to C2",
+      "From T1 to L5"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-1-q001",
+    "lectureId": "ana-x-1",
+    "text": "The Central Nervous System (CNS) is composed of which two structures?",
+    "options": [
+      "Brain and cranial nerves",
+      "Spinal cord and peripheral nerves",
+      "Brain and spinal cord",
+      "Cerebrum and cerebellum"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-1-q002",
+    "lectureId": "ana-x-1",
+    "text": "Which of the following functions are together controlled by the Central Nervous System (CNS)?",
+    "options": [
+      "Digestion, absorption, blood cell production, and hormone storage",
+      "Cognition, emotional processing, movement, and vital autonomic functions",
+      "Hormone release only, without any role in movement",
+      "Muscle contraction, bone growth, and body temperature only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-1-q003",
+    "lectureId": "ana-x-1",
+    "text": "The cerebrum, the largest part of the brain, is responsible for which level of functions?",
+    "options": [
+      "Autonomic functions only, such as respiration",
+      "Coordination of balance only",
+      "Higher-level cognitive, sensory, and motor functions",
+      "Production of cerebrospinal fluid"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-1-q004",
+    "lectureId": "ana-x-1",
+    "text": "Where is the cerebellum located in relation to the cerebrum?",
+    "options": [
+      "Superior to the cerebrum",
+      "Anterior to the cerebrum",
+      "Inferior to the cerebrum",
+      "Lateral to the cerebrum"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-1-q005",
+    "lectureId": "ana-x-1",
+    "text": "Which major brain division controls autonomic functions such as respiration and heart rate?",
+    "options": [
+      "Cerebrum",
+      "Brainstem",
+      "Cerebellum",
+      "Corpus callosum"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-1-q006",
+    "lectureId": "ana-x-1",
+    "text": "Which structure is the outer surface layer of the cerebrum?",
+    "options": [
+      "Subcortical white matter",
+      "Cerebral cortex",
+      "Basal ganglia",
+      "Internal capsule"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-1-q007",
+    "lectureId": "ana-x-1",
+    "text": "Why is the cerebral cortex folded into specific patterns (gyri, sulci, and fissures)?",
+    "options": [
+      "To produce cerebrospinal fluid",
+      "To separate the two hemispheres",
+      "To maximize surface area within the skull",
+      "To increase white matter density"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-1-q008",
+    "lectureId": "ana-x-1",
+    "text": "The gray matter of the cerebral cortex contains which of the following?",
+    "options": [
+      "Myelinated axon tracts only",
+      "Cerebrospinal fluid and ependymal cells",
+      "Neuronal cell bodies, dendrites, and synapses",
+      "Choroid plexus and arachnoid granulations"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-1-q009",
+    "lectureId": "ana-x-1",
+    "text": "What are the elevated ridges or folds on the surface of the cerebral cortex called?",
+    "options": [
+      "Sulci",
+      "Gyri",
+      "Fissures",
+      "Foramina"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-1-q010",
+    "lectureId": "ana-x-1",
+    "text": "The cerebral cortex is folded into specific patterns. What term describes the shallow grooves running between adjacent gyri?",
+    "options": [
+      "Sulci",
+      "Fissures",
+      "Folia",
+      "Foramina"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-1-q011",
+    "lectureId": "ana-x-1",
+    "text": "Which term describes the deep anatomical grooves that separate major brain structures?",
+    "options": [
+      "Gyri",
+      "Sulci",
+      "Fissures",
+      "Folia"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-1-q012",
+    "lectureId": "ana-x-1",
+    "text": "The lateral (Sylvian) fissure separates the temporal lobe from which lobes located above it?",
+    "options": [
+      "Occipital and parietal lobes",
+      "Frontal and parietal lobes",
+      "Frontal and occipital lobes",
+      "Parietal and limbic lobes"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-1-q013",
+    "lectureId": "ana-x-1",
+    "text": "Where is the frontal lobe situated?",
+    "options": [
+      "Posterior to the central sulcus",
+      "Inferior to the lateral sulcus",
+      "At the posterior pole of the cerebrum",
+      "Anterior to the central sulcus"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-x-1-q014",
+    "lectureId": "ana-x-1",
+    "text": "Which cerebral lobe is situated posterior to the central sulcus and superior to the lateral sulcus?",
+    "options": [
+      "Frontal lobe",
+      "Temporal lobe",
+      "Parietal lobe",
+      "Occipital lobe"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-1-q015",
+    "lectureId": "ana-x-1",
+    "text": "The postcentral gyrus, which contains the primary somatosensory cortex, is the key landmark of which lobe?",
+    "options": [
+      "Frontal",
+      "Temporal",
+      "Occipital",
+      "Parietal"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-x-1-q016",
+    "lectureId": "ana-x-1",
+    "text": "Processing somatic sensations, spatial awareness, and body perception are the main functions of which lobe?",
+    "options": [
+      "Frontal lobe",
+      "Parietal lobe",
+      "Temporal lobe",
+      "Occipital lobe"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-1-q017",
+    "lectureId": "ana-x-1",
+    "text": "Which cerebral lobe is primarily responsible for auditory processing and language comprehension?",
+    "options": [
+      "Frontal lobe",
+      "Parietal lobe",
+      "Temporal lobe",
+      "Occipital lobe"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-1-q018",
+    "lectureId": "ana-x-1",
+    "text": "Memory formation is one of the main functions of the temporal lobe. Through which medial temporal structure does it mainly occur?",
+    "options": [
+      "Thalamus",
+      "Hippocampus",
+      "Putamen",
+      "Mamillary bodies"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-1-q019",
+    "lectureId": "ana-x-1",
+    "text": "On a non-contrast CT brain, what is the approximate physical density of the lipid-rich subcortical white matter?",
+    "options": [
+      "0 to 10 HU",
+      "20 to 30 HU",
+      "35 to 45 HU",
+      "More than 100 HU"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-1-q020",
+    "lectureId": "ana-x-1",
+    "text": "On a T1-weighted MRI scan, how does cerebrospinal fluid (CSF) inside the ventricles typically appear?",
+    "options": [
+      "Dark (hypointense)",
+      "Bright white",
+      "Identical to fat",
+      "Always invisible"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-1-q021",
+    "lectureId": "ana-x-1",
+    "text": "Brain anatomy is visualized across three standard planes. Which plane divides the body into anterior and posterior portions?",
+    "options": [
+      "Axial plane",
+      "Coronal plane",
+      "Sagittal plane",
+      "Oblique plane"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-1-q022",
+    "lectureId": "ana-x-1",
+    "text": "A radiologist reviews brain images obtained in the plane that divides the body into superior and inferior portions. Which plane is this?",
+    "options": [
+      "Axial plane",
+      "Coronal plane",
+      "Sagittal plane",
+      "Oblique plane"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-1-q023",
+    "lectureId": "ana-x-1",
+    "text": "Voluntary motor control, planning, decision-making, and personality are governed by which cerebral lobe?",
+    "options": [
+      "Parietal lobe",
+      "Frontal lobe",
+      "Temporal lobe",
+      "Occipital lobe"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-1-q024",
+    "lectureId": "ana-x-1",
+    "text": "Why does subcortical white matter appear darker gray (hypodense) than the cortex on a non-contrast CT?",
+    "options": [
+      "Because of myelin insulation, which gives it a lower physical density",
+      "Because it contains more neuronal cell bodies",
+      "Because it is completely filled with cerebrospinal fluid",
+      "Because it blocks X-rays more than bone"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-1-q025",
+    "lectureId": "ana-x-1",
+    "text": "A patient arrives at the emergency department after head trauma. The team needs a widely available, fast modality to detect acute intracranial hemorrhage and bone fractures. Which modality is preferred?",
+    "options": [
+      "Magnetic Resonance Imaging (MRI)",
+      "Diffusion Tensor Imaging (DTI)",
+      "Computed Tomography (CT)",
+      "Fluoroscopy"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-1-q026",
+    "lectureId": "ana-x-1",
+    "text": "Which imaging modality utilizes strong magnetic fields and radiofrequency pulses to provide exceptional soft-tissue contrast without ionizing radiation?",
+    "options": [
+      "Computed Tomography (CT)",
+      "Plain Radiography (X-ray)",
+      "Magnetic Resonance Imaging (MRI)",
+      "Fluoroscopic Imaging (FL)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-1-q027",
+    "lectureId": "ana-x-1",
+    "text": "Which of the following statements regarding the brainstem is correct?",
+    "options": [
+      "It is the largest part of the brain",
+      "It connects the cerebrum and cerebellum to the spinal cord",
+      "It is primarily dedicated to visual processing",
+      "It always lies superior to the cerebrum"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-1-q028",
+    "lectureId": "ana-x-1",
+    "text": "Which lobe lies inferior to the lateral sulcus, and which lobe is located at the posterior pole of the cerebrum?",
+    "options": [
+      "Parietal lobe; frontal lobe",
+      "Temporal lobe; occipital lobe",
+      "Occipital lobe; temporal lobe",
+      "Frontal lobe; parietal lobe"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-2-q001",
+    "lectureId": "ana-x-2",
+    "text": "Which type of cerebral white matter fibers connects cortical regions within the same hemisphere?",
+    "options": [
+      "Commissural fibers",
+      "Association fibers",
+      "Projection fibers",
+      "Transverse fibers"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-2-q002",
+    "lectureId": "ana-x-2",
+    "text": "Projection fibers are one of the three fiber classifications of the cerebral white matter. They link the cortex to which structures?",
+    "options": [
+      "Corresponding areas of the opposite hemisphere",
+      "Other cortical regions within the same hemisphere",
+      "Lower CNS centers",
+      "The choroid plexus"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-2-q003",
+    "lectureId": "ana-x-2",
+    "text": "Which segment of the corpus callosum is the thin, most anterior-inferior tip that links to the lamina terminalis?",
+    "options": [
+      "Rostrum",
+      "Genu",
+      "Body",
+      "Splenium"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-2-q004",
+    "lectureId": "ana-x-2",
+    "text": "The long, arching central segment (body) of the corpus callosum extends directly over which structures?",
+    "options": [
+      "The third ventricle",
+      "The lateral ventricles",
+      "The fourth ventricle",
+      "The basal ganglia"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-2-q005",
+    "lectureId": "ana-x-2",
+    "text": "Which segment of the corpus callosum is the thick, expanded posterior bulbous end that connects the occipital and parietal lobes?",
+    "options": [
+      "Rostrum",
+      "Genu",
+      "Body (trunk)",
+      "Splenium"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-x-2-q006",
+    "lectureId": "ana-x-2",
+    "text": "On a standard DTI (Diffusion Tensor Imaging) color map, what color represents vertical projection fibers?",
+    "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "Yellow"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-2-q007",
+    "lectureId": "ana-x-2",
+    "text": "On a standard DTI color map, what color represents anterior-posterior association fibers?",
+    "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "White"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-2-q008",
+    "lectureId": "ana-x-2",
+    "text": "Which collection of subcortical gray matter nuclei acts as a critical control center for motor control, movement planning, and procedural learning?",
+    "options": [
+      "Thalamus",
+      "Hypothalamus",
+      "Basal ganglia",
+      "Corpus callosum"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-2-q009",
+    "lectureId": "ana-x-2",
+    "text": "Which structures together form the biconvex, lens-shaped lentiform nucleus?",
+    "options": [
+      "Caudate nucleus + Putamen",
+      "Putamen + Globus pallidus",
+      "Caudate nucleus + Thalamus",
+      "Globus pallidus + Thalamus"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-2-q010",
+    "lectureId": "ana-x-2",
+    "text": "On a non-contrast CT scan, what is the approximate attenuation of the white matter tracts of the internal capsule?",
+    "options": [
+      "0 to 10 HU",
+      "20 to 30 HU",
+      "35 to 45 HU",
+      "60 to 80 HU"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-2-q011",
+    "lectureId": "ana-x-2",
+    "text": "Which broader anatomical unit consists of the caudate nucleus, putamen, and globus pallidus combined?",
+    "options": [
+      "Striatum",
+      "Lentiform nucleus",
+      "Corpus striatum",
+      "Internal capsule"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-2-q012",
+    "lectureId": "ana-x-2",
+    "text": "The internal capsule acts as a vital anatomical boundary. Which medial structures does it separate from the lentiform nucleus?",
+    "options": [
+      "Putamen and globus pallidus",
+      "Claustrum and insula",
+      "Caudate nucleus and thalamus",
+      "Hippocampus and amygdala"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-2-q013",
+    "lectureId": "ana-x-2",
+    "text": "What is the main functional role of the striatum within the basal ganglia?",
+    "options": [
+      "Main output center to the spinal cord",
+      "Sensory relay station for olfaction",
+      "Primary input zone for cortical projections",
+      "Production of cerebrospinal fluid"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-2-q014",
+    "lectureId": "ana-x-2",
+    "text": "On which MRI sequence do the basal ganglia show intermediate gray signal intensity, sharply outlined by the bright internal capsule?",
+    "options": [
+      "T2-weighted",
+      "T1-weighted",
+      "SWI",
+      "FLAIR"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-2-q015",
+    "lectureId": "ana-x-2",
+    "text": "A radiology student reviewing a T2-weighted brain MRI wants to describe the normal deep nuclei. How do the basal ganglia typically appear?",
+    "options": [
+      "Very bright, similar to the CSF signal",
+      "Completely suppressed, like CSF on FLAIR",
+      "Intermediate to slightly low signal intensity",
+      "Prominent dark signal loss on every sequence"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-2-q016",
+    "lectureId": "ana-x-2",
+    "text": "What is the correct order of the corpus callosum segments from anterior to posterior?",
+    "options": [
+      "Splenium → Body → Genu → Rostrum",
+      "Rostrum → Genu → Body → Splenium",
+      "Genu → Rostrum → Splenium → Body",
+      "Body → Genu → Rostrum → Splenium"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q001",
+    "lectureId": "ana-x-3",
+    "text": "The thalami are paired oval gray matter masses that form which part of the third ventricle?",
+    "options": [
+      "Floor",
+      "Roof",
+      "Lateral walls",
+      "Posterior wall"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-3-q002",
+    "lectureId": "ana-x-3",
+    "text": "On a non-contrast CT scan, what is the approximate density of the thalamus?",
+    "options": [
+      "0 to 10 HU",
+      "20 to 30 HU",
+      "35 to 40 HU",
+      "More than 100 HU"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-3-q003",
+    "lectureId": "ana-x-3",
+    "text": "On a T1-weighted MRI, the thalamus appears isointense to which structure?",
+    "options": [
+      "Cerebrospinal fluid",
+      "Cortical gray matter",
+      "Fatty bone marrow",
+      "Posterior limb of the internal capsule"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q004",
+    "lectureId": "ana-x-3",
+    "text": "The hypothalamus lies below the thalamus. Which of the following structures is anatomically included in the hypothalamus?",
+    "options": [
+      "Pineal gland",
+      "Optic chiasm",
+      "Lentiform nucleus",
+      "Splenium"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q005",
+    "lectureId": "ana-x-3",
+    "text": "The mamillary bodies and the infundibulum are anatomically included in which structure?",
+    "options": [
+      "Thalamus",
+      "Pineal gland",
+      "Hypothalamus",
+      "Midbrain"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-3-q006",
+    "lectureId": "ana-x-3",
+    "text": "Which of the following is a function of the hypothalamus?",
+    "options": [
+      "Primary visual processing",
+      "Coordination of voluntary movements",
+      "Temperature regulation and circadian rhythms",
+      "Storage and release of ADH (vasopressin)"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-3-q007",
+    "lectureId": "ana-x-3",
+    "text": "Hunger and thirst, emotional responses, and endocrine control via the pituitary gland are functions of which structure?",
+    "options": [
+      "Thalamus",
+      "Hypothalamus",
+      "Pineal gland",
+      "Pons"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q008",
+    "lectureId": "ana-x-3",
+    "text": "The pineal gland is a small, unpaired, pine-cone shaped midline structure. Where exactly is it located?",
+    "options": [
+      "In the floor of the third ventricle",
+      "In the posterior wall of the third ventricle",
+      "In the sella turcica",
+      "In the dorsal tegmentum of the pons"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q009",
+    "lectureId": "ana-x-3",
+    "text": "What is the normal size of the pineal gland in adults?",
+    "options": [
+      "1 to 2 mm",
+      "5 to 8 mm",
+      "12 mm",
+      "20 to 25 mm"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q010",
+    "lectureId": "ana-x-3",
+    "text": "A pineal gland size greater than which value should raise concern for a mass?",
+    "options": [
+      "5 mm",
+      "8 mm",
+      "15 mm",
+      "40 mm"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-3-q011",
+    "lectureId": "ana-x-3",
+    "text": "In which bony structure at the base of the skull is the pituitary gland situated?",
+    "options": [
+      "Sella turcica (pituitary fossa)",
+      "Foramen magnum (occipital bone)",
+      "Petrous bone (temporal bone)",
+      "Cribriform plate (ethmoid bone)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-3-q012",
+    "lectureId": "ana-x-3",
+    "text": "Approximately what is the transverse diameter of the normal pituitary gland?",
+    "options": [
+      "5 mm",
+      "8 mm",
+      "12 mm",
+      "20 mm"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-3-q013",
+    "lectureId": "ana-x-3",
+    "text": "Which hormone is produced by the anterior lobe of the pituitary gland (adenohypophysis)?",
+    "options": [
+      "ADH (vasopressin)",
+      "Oxytocin",
+      "Prolactin",
+      "Melatonin"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-3-q014",
+    "lectureId": "ana-x-3",
+    "text": "Which part of the pituitary gland is responsible for producing the hormone prolactin?",
+    "options": [
+      "Anterior lobe (adenohypophysis)",
+      "Posterior lobe (neurohypophysis)",
+      "Hypothalamus (infundibulum)",
+      "Pineal gland (third ventricle)"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-3-q015",
+    "lectureId": "ana-x-3",
+    "text": "Which part of the pituitary gland is neural tissue acting as an extension of hypothalamic axons?",
+    "options": [
+      "Anterior lobe (adenohypophysis)",
+      "Posterior lobe (neurohypophysis)",
+      "Pars intermedia of the pineal gland",
+      "Optic chiasm"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q016",
+    "lectureId": "ana-x-3",
+    "text": "The brainstem is the stalk connecting the cerebrum to the spinal cord. It houses the nuclei of which cranial nerves?",
+    "options": [
+      "CN I through XII",
+      "CN III through XII",
+      "CN I through VI",
+      "CN V through VIII only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q017",
+    "lectureId": "ana-x-3",
+    "text": "Which part of the brainstem is the upper portion sitting above the pons?",
+    "options": [
+      "Midbrain",
+      "Medulla oblongata",
+      "Hypothalamus",
+      "Cerebellum"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-3-q018",
+    "lectureId": "ana-x-3",
+    "text": "Which part of the brainstem forms its middle portion?",
+    "options": [
+      "Midbrain",
+      "Pons",
+      "Medulla oblongata",
+      "Thalamus"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q019",
+    "lectureId": "ana-x-3",
+    "text": "What is the greatest diameter of the medulla oblongata?",
+    "options": [
+      "1 cm",
+      "2 cm",
+      "3 cm",
+      "5 cm"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q020",
+    "lectureId": "ana-x-3",
+    "text": "Cardiac rate, rhythmic breathing, and vascular tone/blood pressure (vasomotor control) are controlled by which structure?",
+    "options": [
+      "Cerebellum",
+      "Brainstem",
+      "Basal ganglia",
+      "Thalamus"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q021",
+    "lectureId": "ana-x-3",
+    "text": "Which of the following statements regarding the posterior pituitary (neurohypophysis) is correct?",
+    "options": [
+      "It is true glandular tissue derived from oral ectoderm (Rathke's pouch)",
+      "It produces and secretes GH, TSH, ACTH, and prolactin",
+      "It is neural tissue that stores and releases hormones without synthesizing them",
+      "It is located in the posterior wall of the third ventricle"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-3-q022",
+    "lectureId": "ana-x-3",
+    "text": "The midbrain is the upper portion of the brainstem, sitting above the pons and rostral to which structure?",
+    "options": [
+      "Cerebrum",
+      "Thalamus",
+      "Corpus callosum",
+      "Lateral ventricles"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q023",
+    "lectureId": "ana-x-3",
+    "text": "A CT scan shows a small calcified midline structure in the posterior wall of the third ventricle. What is this structure, and what is its significance?",
+    "options": [
+      "Choroid plexus; a hemorrhage that always needs urgent surgery",
+      "Pineal gland; physiological calcification and a midline landmark",
+      "Pituitary gland; a calcified mass raising concern for tumor",
+      "Thalamus; a normal variant seen only in children"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q024",
+    "lectureId": "ana-x-3",
+    "text": "On MRI, how does the normal \"pituitary bright spot\" appear?",
+    "options": [
+      "Hypointense on T1",
+      "Hyperintense on T1",
+      "Suppressed on FLAIR",
+      "Hyperdense on CT"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q025",
+    "lectureId": "ana-x-3",
+    "text": "A patient is suspected of having a small brainstem infarct. Which imaging option is most sensitive for detecting it?",
+    "options": [
+      "Non-contrast CT of the head",
+      "CT with bone window settings",
+      "Plain skull radiograph",
+      "MRI with DWI"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-x-3-q026",
+    "lectureId": "ana-x-3",
+    "text": "MRI is superior to CT for brainstem anatomy. Which MRI sequence is best for visualizing the cranial nerve roots?",
+    "options": [
+      "T1-weighted",
+      "T2-weighted",
+      "SWI",
+      "FLAIR"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-3-q027",
+    "lectureId": "ana-x-3",
+    "text": "In imaging of the diencephalon and brainstem, CT is considered excellent for detecting which two findings?",
+    "options": [
+      "Acute hemorrhage and pineal calcification",
+      "Small infarcts and cranial nerve roots",
+      "Pituitary bright spot and brainstem anatomy",
+      "Periventricular plaques and edema"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-4-q001",
+    "lectureId": "ana-x-4",
+    "text": "The cerebellum lies posterior to which structures?",
+    "options": [
+      "The thalamus and hypothalamus",
+      "The frontal and parietal lobes",
+      "The pons and medulla oblongata",
+      "The pituitary gland"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-4-q002",
+    "lectureId": "ana-x-4",
+    "text": "Which dural shelf separates the cerebellum from the cerebrum?",
+    "options": [
+      "Falx cerebri",
+      "Tentorium cerebelli",
+      "Lamina terminalis",
+      "Sella turcica"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q003",
+    "lectureId": "ana-x-4",
+    "text": "Which opening is closely related to the cerebellum at its most inferior extent?",
+    "options": [
+      "Foramen magnum",
+      "Foramen of Monro",
+      "Foramen of Magendie",
+      "Jugular foramen"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-4-q004",
+    "lectureId": "ana-x-4",
+    "text": "Which cerebellar function regulates the rhythm and coordination of walking?",
+    "options": [
+      "Motor learning",
+      "Gait control",
+      "Balance and posture",
+      "Motor coordination"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q005",
+    "lectureId": "ana-x-4",
+    "text": "Which cerebellar function adapts and refines motor skills through repetition and feedback?",
+    "options": [
+      "Gait control",
+      "Balance and posture",
+      "Motor learning",
+      "Motor coordination"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-4-q006",
+    "lectureId": "ana-x-4",
+    "text": "The paired lateral ventricles connect to the third ventricle through the foramina of Monro. What is their shape?",
+    "options": [
+      "Diamond-shaped",
+      "C-shaped",
+      "V-shaped",
+      "S-shaped"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q007",
+    "lectureId": "ana-x-4",
+    "text": "Within the ventricular system, where does the third ventricle lie?",
+    "options": [
+      "Posterior to the pons",
+      "Between the thalami",
+      "Inside the cerebellum",
+      "Within the spinal cord"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q008",
+    "lectureId": "ana-x-4",
+    "text": "Which ventricle is diamond-shaped, lies posterior to the pons, and continues as the central canal?",
+    "options": [
+      "Lateral ventricle",
+      "Third ventricle",
+      "Fourth ventricle",
+      "Cerebral aqueduct"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-4-q009",
+    "lectureId": "ana-x-4",
+    "text": "All ventricles are filled with cerebrospinal fluid (CSF). Which type of cells lines all of the ventricles?",
+    "options": [
+      "Ependymal cells",
+      "Neuronal cell bodies",
+      "Arachnoid cells",
+      "Myelin sheath cells"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-4-q010",
+    "lectureId": "ana-x-4",
+    "text": "Which specialized vascular structure is primarily responsible for producing CSF?",
+    "options": [
+      "Arachnoid granulations",
+      "Superior sagittal sinus",
+      "Choroid plexus",
+      "Circle of Willis"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-4-q011",
+    "lectureId": "ana-x-4",
+    "text": "Which ventricles are the largest contributor to CSF production?",
+    "options": [
+      "Lateral ventricles",
+      "Third ventricle",
+      "Fourth ventricle",
+      "Cerebral aqueduct"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-4-q012",
+    "lectureId": "ana-x-4",
+    "text": "What is the total circulating volume of CSF at any given time in an average adult?",
+    "options": [
+      "About 50 mL",
+      "About 150 mL",
+      "About 500 mL",
+      "About 1,000 mL"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q013",
+    "lectureId": "ana-x-4",
+    "text": "The cerebral aqueduct (of Sylvius) connects which two ventricles, and through which part of the brainstem does it pass?",
+    "options": [
+      "Lateral and third ventricles; through the pons",
+      "Third and fourth ventricles; through the midbrain",
+      "Fourth ventricle and subarachnoid space; through the medulla",
+      "Lateral and fourth ventricles; through the thalamus"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q014",
+    "lectureId": "ana-x-4",
+    "text": "What is the single median opening of the fourth ventricle called?",
+    "options": [
+      "Foramen of Monro",
+      "Foramina of Luschka",
+      "Foramen of Magendie",
+      "Foramen magnum"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-4-q015",
+    "lectureId": "ana-x-4",
+    "text": "What is the correct order of CSF flow through the ventricular system?",
+    "options": [
+      "Lateral → Third → Monro → Fourth → Aqueduct",
+      "Lateral → Monro → Third → Aqueduct → Fourth",
+      "Third → Monro → Lateral → Aqueduct → Fourth",
+      "Fourth → Aqueduct → Third → Monro → Lateral"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q016",
+    "lectureId": "ana-x-4",
+    "text": "Through which structures does CSF finally drain into the venous sinuses?",
+    "options": [
+      "Choroid plexus",
+      "Ependymal cells",
+      "Foramina of Luschka",
+      "Arachnoid granulations"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-x-4-q017",
+    "lectureId": "ana-x-4",
+    "text": "The key differentiator of choroid plexus calcification from hemorrhage is that calcification is very dense, often reaching:",
+    "options": [
+      "0 to 10 HU",
+      "20 to 30 HU",
+      "35 to 45 HU",
+      "More than 100 HU"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-x-4-q018",
+    "lectureId": "ana-x-4",
+    "text": "Which MRI sequence is best used for anatomy, landmarks, and ventricular size?",
+    "options": [
+      "T1-weighted",
+      "T2-weighted",
+      "FLAIR",
+      "SWI"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-4-q019",
+    "lectureId": "ana-x-4",
+    "text": "The position of the cerebellar tonsils is assessed relative to which critical radiological landmark?",
+    "options": [
+      "Lamina terminalis",
+      "McRae line",
+      "Tentorium cerebelli",
+      "Lateral sulcus"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q020",
+    "lectureId": "ana-x-4",
+    "text": "Blood travels from the heart to the head through how many main vessels, and how are they arranged?",
+    "options": [
+      "Two vessels; both in the front of the neck",
+      "Four vessels; two in the front and two in the back",
+      "Six vessels; three on each side",
+      "Three vessels; one in the front and two in the back"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q021",
+    "lectureId": "ana-x-4",
+    "text": "Approximately what percentage of the brain's blood supply is delivered by the vertebral arteries?",
+    "options": [
+      "10%",
+      "20%",
+      "50%",
+      "80%"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q022",
+    "lectureId": "ana-x-4",
+    "text": "Which protective ring of vessels at the base of the brain acts as a backup safety system, allowing blood to bypass a blocked vessel from the other side?",
+    "options": [
+      "Confluence of sinuses",
+      "Basilar artery",
+      "Circle of Willis",
+      "Superior sagittal sinus"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-4-q023",
+    "lectureId": "ana-x-4",
+    "text": "The Anterior Cerebral Artery (ACA) supplies the front and top midline of the brain, which mainly controls:",
+    "options": [
+      "Vision",
+      "Legs and feet",
+      "Arms, face, and speech",
+      "Hearing"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q024",
+    "lectureId": "ana-x-4",
+    "text": "Which sinus sweeps along the top edge of the skull, collecting blood from the cerebral hemispheres?",
+    "options": [
+      "Inferior sagittal sinus",
+      "Superior sagittal sinus",
+      "Straight sinus",
+      "Sigmoid sinus"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q025",
+    "lectureId": "ana-x-4",
+    "text": "Which of the following statements regarding the cerebellum is correct?",
+    "options": [
+      "Damage to it always causes paralysis",
+      "It is located in the anterior cranial fossa",
+      "It has hemispheres, vermis, tonsils, and peduncles",
+      "It lies superior to the tentorium cerebelli"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-4-q026",
+    "lectureId": "ana-x-4",
+    "text": "Which MRI sequence is best for CSF mapping, edema, and hydrocephalus, and how does CSF appear on it?",
+    "options": [
+      "T1-weighted; dark (hypointense)",
+      "T2-weighted; bright (hyperintense)",
+      "FLAIR; dark (suppressed)",
+      "SWI; dark (signal loss)"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q027",
+    "lectureId": "ana-x-4",
+    "text": "Hemorrhage, calcification, and hydrocephalus are best evaluated with which imaging option, on which CSF appears dark (0 to 10 HU)?",
+    "options": [
+      "T1-weighted MRI",
+      "T2-weighted MRI",
+      "FLAIR MRI",
+      "Non-contrast CT"
+    ],
+    "correct": 3
+  },
+  {
+    "id": "ana-x-4-q028",
+    "lectureId": "ana-x-4",
+    "text": "A stroke patient presents with weakness of the arm and face together with difficulty in speech. Which artery territory is most likely involved?",
+    "options": [
+      "Anterior Cerebral Artery (ACA)",
+      "Middle Cerebral Artery (MCA)",
+      "Posterior Cerebral Artery (PCA)",
+      "Vertebral artery"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q029",
+    "lectureId": "ana-x-4",
+    "text": "The inferior sagittal sinus runs along the lower fold of the falx cerebri and joins which vein to form the straight sinus?",
+    "options": [
+      "Internal jugular vein",
+      "Great cerebral vein",
+      "Basilar vein",
+      "Superior cerebral vein"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-4-q030",
+    "lectureId": "ana-x-4",
+    "text": "The S-shaped sigmoid sinus, which receives blood from the transverse sinus, drains into which vein?",
+    "options": [
+      "Great cerebral vein",
+      "External jugular vein",
+      "Internal jugular vein",
+      "Basilar vein"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-4-q031",
+    "lectureId": "ana-x-4",
+    "text": "A non-contrast CT of an elderly patient shows bright foci in both lateral ventricles, located at the expected site of the choroid plexus and measuring over 100 HU. What is the best interpretation?",
+    "options": [
+      "Acute intraventricular hemorrhage",
+      "Normal benign choroid plexus calcification",
+      "Obstructive hydrocephalus",
+      "Periventricular demyelinating plaques"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-5-q001",
+    "lectureId": "ana-x-5",
+    "text": "The adult spine has 33 vertebrae arranged in 5 distinct regions. How many vertebrae form the cervical region?",
+    "options": [
+      "5",
+      "7",
+      "12",
+      "4"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-5-q002",
+    "lectureId": "ana-x-5",
+    "text": "How many vertebrae form the sacral region, and what do they form?",
+    "options": [
+      "4 vertebrae; fused to form the coccyx",
+      "5 vertebrae; fused to form the sacrum",
+      "5 vertebrae; separate unfused segments",
+      "7 vertebrae; fused to form the sacrum"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-5-q003",
+    "lectureId": "ana-x-5",
+    "text": "How many vertebrae form the lumbar region, and how many fused vertebrae form the coccyx?",
+    "options": [
+      "5 lumbar; 4 coccygeal",
+      "7 lumbar; 5 coccygeal",
+      "12 lumbar; 4 coccygeal",
+      "5 lumbar; 5 coccygeal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-5-q004",
+    "lectureId": "ana-x-5",
+    "text": "Among the ligaments of the vertebral column, which ligaments connect adjacent transverse processes?",
+    "options": [
+      "Interspinous ligaments",
+      "Supraspinous ligament",
+      "Intertransverse ligaments",
+      "Ligamenta flava"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-5-q005",
+    "lectureId": "ana-x-5",
+    "text": "Which statement correctly describes the three key functions of the spine?",
+    "options": [
+      "Supports the pelvis, protects the brain, and anchors the limbs",
+      "Bears body weight, protects the spinal cord, and anchors back muscles and ribs",
+      "Only protects the spinal cord",
+      "Produces blood cells only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-5-q006",
+    "lectureId": "ana-x-5",
+    "text": "The supraspinous ligament is attached to the tips of the spinous processes between which levels?",
+    "options": [
+      "From the occipital bone to C2",
+      "From C1 to the sacrum",
+      "From C2 to the coccyx",
+      "From T1 to L5"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-5-q007",
+    "lectureId": "ana-x-5",
+    "text": "The spinal cord is part of which system, and where is it found?",
+    "options": [
+      "Central nervous system; within the spinal canal of the vertebral column",
+      "Peripheral nervous system; within the epidural space",
+      "Autonomic nervous system; within the vertebral bodies",
+      "Peripheral nervous system; within the subarachnoid space"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-5-q008",
+    "lectureId": "ana-x-5",
+    "text": "The spinal meninges are contained within the spinal canal. Which structures do they encase?",
+    "options": [
+      "The spinal cord, spinal nerve roots, and the cauda equina",
+      "The spinal cord only, without the nerve roots",
+      "The vertebral bodies and the intervertebral discs",
+      "The aorta and the inferior vena cava"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-5-q009",
+    "lectureId": "ana-x-5",
+    "text": "The spinal subarachnoid space is continuous with which space, and besides CSF, what does it contain?",
+    "options": [
+      "Epidural space; fat and the internal vertebral venous plexus",
+      "Spinal subdural space; nerve roots and periosteum",
+      "Intracranial subarachnoid space; arteries and veins",
+      "Central canal; nothing else, it is completely empty"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-5-q010",
+    "lectureId": "ana-x-5",
+    "text": "What type of spatial resolution does CT of the vertebral column provide for bone?",
+    "options": [
+      "Inferior spatial resolution",
+      "Superior spatial resolution",
+      "Spatial resolution identical to MRI",
+      "No spatial resolution for bone at all"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-5-q011",
+    "lectureId": "ana-x-5",
+    "text": "Besides the paraspinous muscles and epidural fat, which structures does the CT soft tissue window of the spine reveal?",
+    "options": [
+      "The aorta, IVC, and retroperitoneal structures",
+      "Pedicle integrity and cortical margins",
+      "Neural canal dimensions and facet joints",
+      "Complex fractures of the vertebral bodies"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-5-q012",
+    "lectureId": "ana-x-5",
+    "text": "The share of discs in the total height of the vertebral column (about 25%) decreases with age because:",
+    "options": [
+      "The vertebral bodies grow taller",
+      "The number of discs increases",
+      "Disc height is lost",
+      "The discs become more hydrated"
+    ],
+    "correct": 2
+  },
+  {
+    "id": "ana-x-5-q013",
+    "lectureId": "ana-x-5",
+    "text": "Intervertebral discs are wedge shaped in which regions?",
+    "options": [
+      "Thoracic only",
+      "Cervical and lumbar",
+      "Sacral and coccygeal",
+      "Thoracic and sacral"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-5-q014",
+    "lectureId": "ana-x-5",
+    "text": "Which ligaments connect adjacent spinous processes?",
+    "options": [
+      "Intertransverse ligaments",
+      "Interspinous ligaments",
+      "Ligamenta flava",
+      "Anterior longitudinal ligament"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-5-q015",
+    "lectureId": "ana-x-5",
+    "text": "In myelography, non-ionic iodinated contrast is injected directly into the:",
+    "options": [
+      "Subarachnoid space",
+      "Epidural space",
+      "Subdural space",
+      "Central canal"
+    ],
+    "correct": 0
+  },
+  {
+    "id": "ana-x-5-q016",
+    "lectureId": "ana-x-5",
+    "text": "Which group lists the clinical indications of myelography?",
+    "options": [
+      "Fractures, osteoporosis, and scoliosis",
+      "Nerve root compression, spinal stenosis, and canal mass lesions",
+      "Stroke, hydrocephalus, and brain tumors",
+      "Acute trauma only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-5-q017",
+    "lectureId": "ana-x-5",
+    "text": "Intervertebral discs, joining the vertebral bodies from C2 to the sacrum, are described as:",
+    "options": [
+      "Hyaline cartilaginous discs",
+      "Fibro-cartilaginous discs",
+      "Elastic cartilaginous discs",
+      "Bony discs"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-5-q018",
+    "lectureId": "ana-x-5",
+    "text": "Which comparison of the longitudinal ligaments is correct?",
+    "options": [
+      "Anterior prevents hyperflexion; posterior prevents hyperextension",
+      "Anterior prevents hyperextension; posterior prevents hyperflexion",
+      "Anterior prevents rotation; posterior prevents lateral bending",
+      "Both prevent rotation only"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-5-q019",
+    "lectureId": "ana-x-5",
+    "text": "How many potential spaces are found around the spinal cord?",
+    "options": [
+      "2 spaces",
+      "3 spaces",
+      "4 spaces",
+      "5 spaces"
+    ],
+    "correct": 1
+  },
+  {
+    "id": "ana-x-5-q020",
+    "lectureId": "ana-x-5",
+    "text": "In myelography, contrast is introduced at L3–L4 under fluoroscopic guidance by:",
+    "options": [
+      "Intravenous injection",
+      "Cervical puncture",
+      "Lumbar puncture",
+      "Oral administration"
+    ],
+    "correct": 2
+  }
+]

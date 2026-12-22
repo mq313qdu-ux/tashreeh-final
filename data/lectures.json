@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ana-d-1",
+    "title": "Neuroanatomy & Neuroimaging",
+    "label": "المحاضرة 1",
+    "section": "مرشحات التشريح",
+    "order": 1,
+    "icon": "📘"
+  },
+  {
+    "id": "ana-d-2",
+    "title": "Corpus Callosum & Basal Ganglia",
+    "label": "المحاضرة 2",
+    "section": "مرشحات التشريح",
+    "order": 2,
+    "icon": "📗"
+  },
+  {
+    "id": "ana-d-3",
+    "title": "Diencephalon, Midline Glands & Brainstem",
+    "label": "المحاضرة 3",
+    "section": "مرشحات التشريح",
+    "order": 3,
+    "icon": "📙"
+  },
+  {
+    "id": "ana-d-4",
+    "title": "Cerebellum, Ventricles, CSF & Cerebral Vessels",
+    "label": "المحاضرة 4",
+    "section": "مرشحات التشريح",
+    "order": 4,
+    "icon": "📕"
+  },
+  {
+    "id": "ana-d-5",
+    "title": "Vertebral Column",
+    "label": "المحاضرة 5",
+    "section": "مرشحات التشريح",
+    "order": 5,
+    "icon": "📔"
+  },
+  {
+    "id": "ana-x-1",
+    "title": "Neuroanatomy & Neuroimaging",
+    "label": "المحاضرة 1",
+    "section": "الأسئلة الإضافية",
+    "order": 6,
+    "icon": "📓"
+  },
+  {
+    "id": "ana-x-2",
+    "title": "Corpus Callosum & Basal Ganglia",
+    "label": "المحاضرة 2",
+    "section": "الأسئلة الإضافية",
+    "order": 7,
+    "icon": "📒"
+  },
+  {
+    "id": "ana-x-3",
+    "title": "Diencephalon, Midline Glands & Brainstem",
+    "label": "المحاضرة 3",
+    "section": "الأسئلة الإضافية",
+    "order": 8,
+    "icon": "📚"
+  },
+  {
+    "id": "ana-x-4",
+    "title": "Cerebellum, Ventricles, CSF & Cerebral Vessels",
+    "label": "المحاضرة 4",
+    "section": "الأسئلة الإضافية",
+    "order": 9,
+    "icon": "📘"
+  },
+  {
+    "id": "ana-x-5",
+    "title": "Vertebral Column",
+    "label": "المحاضرة 5",
+    "section": "الأسئلة الإضافية",
+    "order": 10,
+    "icon": "📗"
+  }
+]

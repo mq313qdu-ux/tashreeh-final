@@ -1,0 +1,10 @@
+{
+  "id": "tashreeh-final",
+  "name": "فاينل التشريح",
+  "platformTitle": "منصة QDU للاختبار التفاعلي",
+  "author": "مقتدى الكناني",
+  "contentVersion": "tashreeh-final-1",
+  "enrichmentFiles": [
+    "enrichment.json"
+  ]
+}
