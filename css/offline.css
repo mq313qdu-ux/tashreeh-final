@@ -1,0 +1,21 @@
+/* «بدون إنترنت»: the button on top of the home page and its window of three steps */
+.offline-btn { position: fixed; top: 20px; right: 20px; display: inline-flex; align-items: center; gap: 7px; height: 45px; padding: 0 17px; border: 0; border-radius: 23px; background: #fff; color: #3730a3; font: 800 .95rem 'Cairo', 'Tajawal', sans-serif; white-space: nowrap; cursor: pointer; box-shadow: 0 4px 12px rgba(0, 0, 0, .15); transition: transform .2s; }
+.offline-btn svg { width: 1.25em; height: 1.25em; flex: none; } .offline-btn:active { transform: scale(.96); } .offline-btn:focus-visible { outline: 3px solid #a5b4fc; outline-offset: 2px; }
+.offline-btn.ready { color: #047857; }
+.dark-mode .offline-btn { background: #2c3e50; color: #c7d2fe; } .dark-mode .offline-btn.ready { color: #6ee7b7; }
+#app:not([data-page="home"]) .offline-btn, .study-mode .offline-btn { display: none; }
+.dlg-back .modal.dlg.off { max-width: 440px; max-height: calc(100dvh - 24px); overflow-y: auto; }
+.off .dlg-ico svg { width: 36px; height: 36px; } .off .dlg-x svg { width: 22px; height: 22px; }
+.off a.dlg-btn { text-decoration: none; } .off .dlg-btn { width: 100%; margin-top: 12px; } .off .dlg-btn + .dlg-btn { margin-top: 8px; }
+.off-steps { list-style: none; margin: 18px 0 0; padding: 0; text-align: start; }
+.off-step { display: flex; gap: 13px; padding: 12px 0; border-top: 1.5px solid var(--l); } .off-step > div { flex: 1; min-width: 0; }
+.off-n { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--l); color: var(--s); font-weight: 800; line-height: 1; }
+.off-n svg { width: 18px; height: 18px; }
+.off-step.on .off-n { border-color: transparent; background: var(--a); color: #fff; } .off-step.ok .off-n { border-color: transparent; background: #047857; color: #fff; }
+.off-step h4 { margin: 0; font-size: 1.05rem; font-weight: 700; line-height: 34px; color: var(--s); } .off-step.on h4 { font-weight: 900; color: var(--i); }
+.off-step ol { margin: 4px 0 0; padding-inline-start: 20px; font-size: 1rem; font-weight: 600; line-height: 2; } .off-key { display: inline-grid; place-items: center; width: 30px; height: 30px; margin: 0 3px; border-radius: 9px; background: var(--ab); color: var(--i); vertical-align: middle; } .off-key svg { width: 18px; height: 18px; }
+.modal.dlg.off .off-note { margin-top: 10px; font-size: .92rem; } .modal.dlg.off .off-err { color: #be123c; font-weight: 700; } .dark .modal.dlg.off .off-err { color: #fda4af; }
+.off-load { display: flex; justify-content: space-between; gap: 10px; margin-top: 4px; font-size: .95rem; font-weight: 600; color: var(--s); } .off-pct { color: var(--i); font-variant-numeric: tabular-nums; } .off-bar i { transition: width .2s; }
+@media (max-width: 720px) { .header:has(~ #nav) { padding-top: 64px; } }
+@media (max-width: 768px) { .offline-btn { top: 10px; right: 10px; } }
+@media (max-width: 600px) { .offline-btn { height: 38px; padding: 0 13px; font-size: .88rem; } }

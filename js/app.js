@@ -17,7 +17,7 @@
   // dialog({icon,title,name,text,done,total,time,buttons:[{id,label,cls,icon}]}) -> Promise<id|null>
   const D = (d) => `<svg class="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const DI = { door: D('<path d="M13 4H6.500A1.500 1.500 0 0 0 5 5.500v13A1.500 1.500 0 0 0 6.500 20H13M10.500 12H20M16.500 8l4 4-4 4"/>'), play: D('<path fill="currentColor" d="M8 5.500v13l10.500-6.500z"/>'), save: D('<path d="M7 4h10a1.500 1.500 0 0 1 1.500 1.500V20L12 16l-6.500 4V5.500A1.500 1.500 0 0 1 7 4z"/>'),
-    again: D('<path d="M4 12a8 8 0 0 1 13.700-5.600L20 8.500M20 4v4.500h-4.500M20 12a8 8 0 0 1-13.700 5.600L4 15.500M4 20v-4.500h4.500"/>'), bin: D('<path d="M5 7h14M9.500 7V4.500h5V7M7 7l1 13h8l1-13M10.500 11v5M13.500 11v5"/>'), x: D('<path d="M6.500 6.500l11 11M17.500 6.500l-11 11"/>') };
+    again: D('<path d="M4 12a8 8 0 0 1 13.700-5.600L20 8.500M20 4v4.500h-4.500M20 12a8 8 0 0 1-13.700 5.600L4 15.500M4 20v-4.500h4.500"/>'), bin: D('<path d="M5 7h14M9.500 7V4.500h5V7M7 7l1 13h8l1-13M10.500 11v5M13.500 11v5"/>'), book: D('<path d="M12 6.500C10 5 7 4.500 3.500 4.500v13.500c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/>'), x: D('<path d="M6.500 6.500l11 11M17.500 6.500l-11 11"/>') };
   App.dialog = function (o) {
     return new Promise((resolve) => {
       const root = $('#modalRoot'), back = document.activeElement, dark = $('#app').classList.contains('dark-mode');
@@ -39,7 +39,7 @@
   };
   App.modalOpen = () => !!$('#modalRoot').firstChild;
   App.go = (hash) => { if (location.hash === hash) App.render(); else location.hash = hash; };
-  App.lectureTitle = (id) => { const l = App.content.lectureById.get(id); return l ? l.title : null; };
+  App.lectureTitle = (id) => { const l = App.content.lectureById.get(id); return l ? l.fullTitle : null; };
 
   function applyTheme() {
     const dark = App.state.settings.dark, app = $('#app');
@@ -96,9 +96,10 @@
     const groups = [];
     c.lectures.forEach((l, i) => {
       let g = groups[groups.length - 1];
-      if (!g || g.name !== l.section) groups.push((g = { name: l.section, cards: [] }));
-      g.cards.push(card(l, i));
+      if (!g || g.name !== l.section) groups.push((g = { name: l.section, ids: [], cards: [] }));
+      g.ids.push(l.id); g.cards.push(card(l, i));
     });
+    if (QDU.Sections && groups.length > 1) return QDU.Sections.page(strip, groups);
     return strip + (QDU.Preview ? QDU.Preview.panel() : '') + groups.map((g) => `${g.name ? `<div class="section-head"><h2>📚 ${esc(g.name)}</h2></div>` : ''}<div class="lecture-grid">${g.cards.join('')}</div>`).join('');
   }
 
@@ -131,8 +132,9 @@
     const r = (App.route = parse()), view = $('#view');
     $('#app').dataset.page = r.name;
     renderNav(r);
-    if (r.name === 'quiz') { if (!QDU.Quiz.view(r.id)) { App.go('#/'); } return; }
-    if (r.name === 'results') { if (!QDU.Quiz.results(r.id)) { App.go('#/history'); } return; }
+    if (r.name === 'quiz') { if (!QDU.Quiz.view(r.id)) { App.go('#/'); } else if (QDU.Sections) QDU.Sections.seen(QDU.Quiz.active().lectureId); return; }
+    if (r.name === 'results') { if (!QDU.Quiz.results(r.id)) { App.go('#/history'); } else if (QDU.Sections) QDU.Sections.seen((App.state.attempts.find((x) => x.id === r.id) || {}).lectureId); return; }
+    if (QDU.Sections && r.name !== 'home') QDU.Sections.seen(null);
     view.innerHTML = r.name === 'home' ? homePage() : QDU.Pages.render(r.name); // pages: js/pages.js
     window.scrollTo(0, 0);
   };

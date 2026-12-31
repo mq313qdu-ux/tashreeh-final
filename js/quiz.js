@@ -45,7 +45,7 @@
   };
   Quiz.start = function (kind, lectureId) {
     const c = content(), s = st();
-    if (kind === 'lecture') { const l = c.lectureById.get(lectureId); return Quiz.startWith('lecture', lectureId, (c.byLecture.get(lectureId) || []).map((q) => q.id), l ? l.title : ''); }
+    if (kind === 'lecture') { const l = c.lectureById.get(lectureId); return Quiz.startWith('lecture', lectureId, (c.byLecture.get(lectureId) || []).map((q) => q.id), l ? l.fullTitle : ''); }
     if (kind === 'favorites') return Quiz.startWith('favorites', null, C.favoriteIds(s, c), 'اختبار من المفضلة');
     return Quiz.startWith('mistakes', null, C.activeMistakeIds(s, c), 'اختبار من الأخطاء');
   };
@@ -136,7 +136,7 @@
       </div>
       <div class="question-section">
         ${q.retryOf ? `<div class="x-retry">${ic.again}<span>رجعلك هذا السؤال، ركّز عليه هالمرة</span></div>` : ''}
-        <div class="question-header"><div class="question-text q-text" dir="ltr" lang="en"><span class="q-num">${idx + 1}.</span> ${X.text(q.text, { key: keys, gloss: x && x.gloss }, marked, ui.gl)}</div></div>
+        ${q.tag ? `<div class="q-tag">${esc(q.tag)}</div>` : ''}<div class="question-header"><div class="question-text q-text" dir="ltr" lang="en"><span class="q-num">${idx + 1}.</span> ${X.text(q.text, { key: keys, gloss: x && x.gloss }, marked, ui.gl)}</div></div>
         ${x ? X.gloss(x, ui.gl) : ''}${x && x.clues ? X.clues(x, (session.clues || {})[q.id] || 1, !!ans) : ''}
         ${trBlock}
         <div class="options-container">${optHtml}</div>
@@ -178,6 +178,7 @@
       if ((!r.isCorrect && App().site.retryWrong !== false) || guess) session.qids.splice(Math.min(session.idx + 3, session.qids.length), 0, q.id + '~r');
     }
     ui.sel = i; ui.fresh = true; ui.gl = null; persist();
+    if (!r.isCorrect && QDU.Sound) QDU.Sound.play('wrong');
     QDU.Pages.unlock(r.newAchievements);
     renderQuiz(); App().renderNav();
     if (r.isCorrect && !x) { // questions with extra notes wait for the student to read them

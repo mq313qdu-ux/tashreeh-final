@@ -51,7 +51,7 @@ async function open(query, store, voices, contentMode = 'fixture') {
   const state = () => w.QDU.App.state;
   return { w, $, $$, key, keyup, click, act, counter, storeDump, state, sleep };
 }
-const startLec = async (p, n) => { p.click(p.$$('.lecture-card')[n - 1]); await p.sleep(20); };
+const startLec = async (p, n) => { if (p.$('.sec-card')) { p.w.location.hash = '#/s/1'; await p.sleep(20); } p.click(p.$$('.lecture-card')[n - 1]); await p.sleep(20); };
 const gear = (p) => { if (!p.$('.settings-panel')) p.act('qSettings'); };
 const setSel = (p, k, v) => { const el = p.$(`select[data-set="${k}"]`); el.value = v; el.dispatchEvent(new p.w.Event('change', { bubbles: true })); };
 const ansIdx = (p, i) => p.click(p.$$('.option-btn')[i]);

@@ -32,7 +32,7 @@
       if (!l || l.id == null || !String(l.title || '').trim()) { warnings.push('محاضرة بلا id أو عنوان تم تجاهلها'); continue; }
       const id = String(l.id);
       if (lectureById.has(id)) { warnings.push('معرّف محاضرة مكرر: ' + id); continue; }
-      const lec = { id, title: String(l.title), icon: l.icon || '📘', order: Number.isFinite(l.order) ? l.order : null, number: l.number != null && String(l.number).trim() ? String(l.number).trim() : null, label: String(l.label || '').trim(), section: String(l.section || '').trim() };
+      const lec = { id, title: String(l.title), fullTitle: String(l.fullTitle || l.title), icon: l.icon || '📘', order: Number.isFinite(l.order) ? l.order : null, number: l.number != null && String(l.number).trim() ? String(l.number).trim() : null, label: String(l.label || '').trim(), section: String(l.section || '').trim() };
       lectureById.set(id, lec); lectures.push(lec);
     }
     lectures.sort((a, b) => (a.order ?? 1e9) - (b.order ?? 1e9) || lectures.indexOf(a) - lectures.indexOf(b));
@@ -46,7 +46,7 @@
       if (!String(q.text || '').trim() || opts.length < 2) { warnings.push('سؤال غير صالح: ' + id); continue; }
       if (!Number.isInteger(q.correct) || q.correct < 0 || q.correct >= opts.length) { warnings.push('رقم الإجابة الصحيحة خارج المدى: ' + id); continue; }
       if (!lectureById.has(String(q.lectureId))) { warnings.push('سؤال بمحاضرة غير موجودة: ' + id); continue; }
-      const item = { id, lectureId: String(q.lectureId), text: String(q.text), options: opts, correct: q.correct };
+      const item = { id, lectureId: String(q.lectureId), text: String(q.text), options: opts, correct: q.correct }; if (q.tag) item.tag = String(q.tag);
       questions.push(item); qById.set(id, item); byLecture.get(item.lectureId).push(item);
     }
 
