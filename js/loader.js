@@ -46,7 +46,7 @@
       if (!String(q.text || '').trim() || opts.length < 2) { warnings.push('سؤال غير صالح: ' + id); continue; }
       if (!Number.isInteger(q.correct) || q.correct < 0 || q.correct >= opts.length) { warnings.push('رقم الإجابة الصحيحة خارج المدى: ' + id); continue; }
       if (!lectureById.has(String(q.lectureId))) { warnings.push('سؤال بمحاضرة غير موجودة: ' + id); continue; }
-      const item = { id, lectureId: String(q.lectureId), text: String(q.text), options: opts, correct: q.correct }; if (q.tag) item.tag = String(q.tag);
+      const item = { id, lectureId: String(q.lectureId), text: String(q.text), options: opts, correct: q.correct };
       questions.push(item); qById.set(id, item); byLecture.get(item.lectureId).push(item);
     }
 

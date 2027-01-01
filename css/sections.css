@@ -1,0 +1,23 @@
+/* Home page: the two big section cards, and the bar on top of a section's lectures */
+.sec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; max-width: 980px; margin: 18px auto 0; }
+.sec-card, .sec-bar { --a: #4f46e5; --b: #312e81; --t: #e0e7ff; --k: #3730a3; background: linear-gradient(140deg, var(--a), var(--b)); color: #fff; font-family: 'Cairo', 'Tajawal', sans-serif; box-shadow: 0 20px 44px -22px var(--b); }
+.sec-card.lab, .sec-bar.lab { --a: #0f766e; --b: #134e4a; --t: #ccfbf1; --k: #115e59; }
+.sec-card { position: relative; display: flex; flex-direction: column; align-items: center; padding: 34px 28px 28px; border-radius: 30px; overflow: hidden; text-align: center; text-decoration: none; transition: transform .25s, box-shadow .25s; }
+.sec-card::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 50% var(--y, 73px), rgba(255, 255, 255, .15) 0 78px, rgba(255, 255, 255, .09) 79px 128px, rgba(255, 255, 255, .04) 129px 184px, transparent 185px); }
+.sec-card > * { position: relative; }
+.sec-card:hover { transform: translateY(-6px); box-shadow: 0 28px 50px -22px var(--b); } .sec-card:active { transform: scale(.985); }
+.sec-card:focus-visible { outline: 4px solid #a5b4fc; outline-offset: 3px; }
+.sec-ico { display: grid; place-items: center; flex: none; width: 78px; height: 78px; border-radius: 26px; background: rgba(255, 255, 255, .17); } .sec-ico svg { width: 42px; height: 42px; }
+.sec-card h3 { margin: 16px 0 0; font-size: 1.65rem; font-weight: 900; line-height: 1.4; }
+.sec-card p { margin: 2px 0 0; font-size: 1.08rem; font-weight: 700; color: var(--t); }
+.sec-prog { display: flex; justify-content: space-between; width: 100%; margin-top: 20px; font-size: .95rem; font-weight: 700; color: var(--t); } .sec-prog b { color: #fff; font-weight: 800; }
+.sec-track { width: 100%; height: 9px; margin-top: 7px; border-radius: 9px; background: rgba(255, 255, 255, .2); overflow: hidden; } .sec-track i { display: block; height: 100%; border-radius: 9px; background: #fff; }
+.sec-btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 52px; padding: 8px 26px; border-radius: 17px; background: #fff; color: var(--k); font-size: 1.06rem; font-weight: 800; text-decoration: none; } .sec-btn svg { width: 1.2em; height: 1.2em; }
+.sec-card .sec-btn { width: 100%; margin-top: 22px; }
+.sec-bar { display: flex; align-items: center; gap: 18px; margin-top: 18px; padding: 20px 24px; border-radius: 28px; }
+.sec-bar .sec-ico { width: 62px; height: 62px; border-radius: 21px; } .sec-bar .sec-ico svg { width: 34px; height: 34px; }
+.sec-bar h2 { flex: 1; min-width: 0; margin: 0; font-size: 1.5rem; font-weight: 900; line-height: 1.4; }
+.sec-bar .sec-btn { transition: background .2s; } .sec-bar .sec-btn:hover { background: var(--t); } .sec-bar .sec-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.sec-in { animation: secIn .35s both; } @keyframes secIn { from { opacity: 0; transform: translateY(14px); } }
+@media (max-width: 720px) { .sec-grid { gap: 18px; } .sec-card { padding: 26px 22px 22px; } .sec-card { --y: 65px; } .sec-bar { flex-wrap: wrap; gap: 14px; padding: 18px; } .sec-bar .sec-btn { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .sec-card, .sec-in { transition: none; animation: none; } }

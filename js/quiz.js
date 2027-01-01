@@ -136,7 +136,7 @@
       </div>
       <div class="question-section">
         ${q.retryOf ? `<div class="x-retry">${ic.again}<span>رجعلك هذا السؤال، ركّز عليه هالمرة</span></div>` : ''}
-        ${q.tag ? `<div class="q-tag">${esc(q.tag)}</div>` : ''}<div class="question-header"><div class="question-text q-text" dir="ltr" lang="en"><span class="q-num">${idx + 1}.</span> ${X.text(q.text, { key: keys, gloss: x && x.gloss }, marked, ui.gl)}</div></div>
+        <div class="question-header"><div class="question-text q-text" dir="ltr" lang="en"><span class="q-num">${idx + 1}.</span> ${X.text(q.text, { key: keys, gloss: x && x.gloss }, marked, ui.gl)}</div></div>
         ${x ? X.gloss(x, ui.gl) : ''}${x && x.clues ? X.clues(x, (session.clues || {})[q.id] || 1, !!ans) : ''}
         ${trBlock}
         <div class="options-container">${optHtml}</div>
